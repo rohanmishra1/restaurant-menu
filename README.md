@@ -25,7 +25,7 @@ This project is developed as a beginner-level web development project for B.Tech
 ```
 Restaurant-Website/
 │
-├── index.html
+├── main.html
 ├── style.css
 └── README.md
 ```
@@ -34,8 +34,8 @@ Restaurant-Website/
 
 1. Download or clone the project.
 2. Open the project folder in Visual Studio Code.
-3. Make sure both index.html and style.css are in the same folder.
-4. Open the index.html file in any web browser.
+3. Make sure both main.html and style.css are in the same folder.
+4. Open the main.html file in any web browser.
 5. The restaurant menu website will appear on your screen.
 
 ## 6. HTML Concepts Used
