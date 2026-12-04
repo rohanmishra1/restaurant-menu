@@ -22,12 +22,13 @@ This project is developed as a beginner-level web development project for B.Tech
 - Footer containing restaurant information.
 
 ## 4. Project Structure
-
+```
 Restaurant-Website/
 │
 ├── index.html
 ├── style.css
 └── README.md
+```
 
 ## 5. How to Run the Project
 
