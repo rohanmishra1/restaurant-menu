@@ -1,0 +1,83 @@
+/* Basic Page Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8ee;
+}
+/* Header */
+header {
+    background-color: #29231f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header h1 {
+    color: #e6b85c;
+    letter-spacing: 3px;
+}
+/* Navigation Bar */
+nav {
+    background-color: #b84c2d;
+    text-align: center;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: yellow;
+}
+/* Welcome Section */
+.welcome {
+    background-color: #f2dfc2;
+    text-align: center;
+    padding: 40px;
+}
+.welcome h2 {
+    color: #963c25;
+    font-size: 28px;
+}
+/* Menu Section */
+.menu {
+    width: 80%;
+    margin: auto;
+    padding: 25px;
+}
+.menu h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #963c25;
+}
+/* Menu Categories */
+.menu section {
+    margin-top: 30px;
+}
+.menu h3 {
+    color: #b84c2d;
+    border-bottom: 2px solid #d6a84f;
+    padding-bottom: 8px;
+}
+/* Food Items */
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 17px;
+}
+.item:hover {
+    background-color: #f5e8d5;
+}
+/* Footer */
+footer {
+    background-color: #29231f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+footer h3 {
+    color: #e6b85c;
+}
